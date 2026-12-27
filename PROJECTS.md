@@ -29,11 +29,6 @@ Customer feedback, support workflows, order tracking and operational dashboards 
 
 **Status:** Working modules and ongoing improvements.
 
-## Market Intelligence
-Analysis and monitoring workflows for competitor prices, product identity and market positioning. Results are evaluated against the quality and freshness of the underlying evidence rather than treating every apparent match as a fact.
-
-**Status:** Research and pilot workflows.
-
 ## Working principles
 
 - Make the decision measurable before automating it.

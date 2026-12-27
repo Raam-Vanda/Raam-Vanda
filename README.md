@@ -13,7 +13,6 @@ I turn the everyday complexity of e-commerce into structured, measurable systems
 | [Catalog Quality & Reconciliation](PROJECTS.md#catalog-quality--reconciliation) | Product identity, variation-level checks, and catalog consistency | Operational use |
 | [Warehouse & Fulfillment](PROJECTS.md#warehouse--fulfillment) | Inventory, order-bound procurement, traceability, and shipping workflows | Active development and controlled pilots |
 | [Customer Operations & Analytics](PROJECTS.md#customer-operations--analytics) | Customer support workflows, satisfaction tracking, and operational dashboards | Working modules; ongoing improvements |
-| [Market Intelligence](PROJECTS.md#market-intelligence) | Competitor price and assortment monitoring, with evidence-based comparisons | Research and pilot workflows |
 
 **Tools & methods:** Python · SQL · PostgreSQL · PHP · Laravel · Filament · WooCommerce · REST APIs · Google Sheets · Excel · Looker Studio · Git · data quality and regression testing
 
